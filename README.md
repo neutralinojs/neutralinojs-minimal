@@ -2,6 +2,22 @@
 
 The default template for a Neutralinojs app. It's possible to use your favorite frontend framework by using [these steps](https://neutralino.js.org/docs/getting-started/using-frontend-libraries).
 
+## Getting Started
+
+Run the application in development mode:
+```bash
+neu run
+```
+
+Build distributable binaries:
+```bash
+neu build
+```
+
+## API Permissions
+
+By default, `neutralino.config.json` only enables `app.*`, `os.*`, and `debug.log` in `nativeAllowList`. To use additional native namespaces (such as `filesystem.*` or `computer.*`), add them to `nativeAllowList` in `neutralino.config.json` and restart the app. See the [configuration documentation](https://neutralino.js.org/docs/configuration/neutralino.config.json) for details.
+
 ## Contributors
 
 [![Contributors](https://contrib.rocks/image?repo=neutralinojs/neutralinojs-minimal)](https://github.com/neutralinojs/neutralinojs-minimal/graphs/contributors)
